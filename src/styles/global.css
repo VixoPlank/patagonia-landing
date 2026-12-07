@@ -1,0 +1,26 @@
+@import "@fontsource/crimson-pro/500.css";
+@import "@fontsource/crimson-pro/600.css";
+@import "@fontsource/crimson-pro/700.css";
+@import "@fontsource/recursive/400.css";
+@import "@fontsource/recursive/500.css";
+@import "@fontsource/recursive/600.css";
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f3efe5;
+  --color-on-cream: #1e2922;
+  --color-sand: #e5dece;
+  --color-on-sand: #1e2922;
+  --color-muted: #68685e;
+  --color-ember: #a4462f;
+  --color-ember-hover: #843823;
+  --color-forest: #263e32;
+  --color-outline: #a9a18f;
+  --color-outline-subtle: #d7cfbd;
+  --font-display: "Crimson Pro", Georgia, serif;
+  --font-body: "Recursive", Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+::selection { background: #a4462f; color: #fff; }
